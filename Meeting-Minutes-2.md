@@ -13,7 +13,7 @@ End time: 10:13 pm
 ### Decisions 
 ===========
 1. Did research on how we complete the SDS report step by step. 
-2.Our designing part must follow the criteria of all the instructions.
+2. Our designing part must follow the criteria of all the instructions.
 3. Each team member must do one sequence diagram.
 
 ### Actions 
