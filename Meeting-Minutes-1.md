@@ -2,7 +2,9 @@
 
 ## Date/Location: 17-August-2023, at Slack
 
-### Attendance: Iffaat (IT), Zihan (ZN), Yeasin (YN), Tanvir (TR), Raian (RN).
+### Attendance: 
+
+Iffaat (IT), Zihan (ZN), Yeasin (YN), Tanvir (TR), Raian (RN).
 
 Start time: 9:57 pm
 
