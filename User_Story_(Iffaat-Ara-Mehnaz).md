@@ -1,11 +1,11 @@
 # User Story _ Iffaat Ara Mehnaz
 
-### ## # User Story: Faculty Evaluation
+### User Story: Faculty Evaluation
 
 As a student, I want to be able to provide feedback and evaluate my faculty members through the university's website, 
 so that I can contribute to improving the teaching quality and provide valuable insights for future students.
 
-### ## Confirmation:
+### Confirmation:
 
 • I can log in to the university website using my student credentials to access the faculty evaluation feature.
 
