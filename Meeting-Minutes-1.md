@@ -6,9 +6,12 @@ Attendance: Iffaat (IT), Zihan (ZN), Yeasin (YN), Tanvir (TR), Raian (RN).
 Start time: 9:57 pm
 End time: 10:54 pm
 
+
 Decisions ===========
 1. Did research on which field our team wants to do the project on.
 2. Our team wants to project work on HTML, CSS and JavaScripts.
+
+
 Actions =========
 
 1. Created Trello board and maintenance 2. Created Slack board and maintenance 3. Created GitHub Repository
