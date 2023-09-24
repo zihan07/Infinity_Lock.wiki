@@ -15,21 +15,21 @@ so that I can contribute to improving the teaching quality and provide valuable 
 
 • Next to each course on the list, there is an option to "Evaluate Faculty" or "Provide Feedback."
 
-• When I choose to evaluate a faculty member, I am presented with a form that allows me to rate
+• When I choose to evaluate a faculty member, I am presented with a form that allows me to rate and provide comments on various aspects of 
 
-and provide comments on various aspects of their teaching.
+their teaching.
 
 • The evaluation form typically includes categories such as teaching effectiveness, communication,
 
 responsiveness, organization, and course content.
 
-• I can rate each category on a numerical scale or select from predefined options (e.g., Excellent,
+• I can rate each category on a numerical scale or select from predefined options (e.g., Excellent, Good, Fair, Poor) that reflect my 
 
-Good, Fair, Poor) that reflect my experience.
+experience.
 
-• There is an additional section where I can provide open-ended comments to elaborate on my
+• There is an additional section where I can provide open-ended comments to elaborate on my ratings, share specific experiences, and suggest 
 
-ratings, share specific experiences, and suggest areas for improvement.
+areas for improvement.
 
 • The website ensures that my feedback remains anonymous, protecting my identity and
 
@@ -39,13 +39,11 @@ encouraging honest and constructive input.
 
 my feedback has been recorded.
 
-• If I have multiple courses with different faculty members, I can evaluate each faculty member
+• If I have multiple courses with different faculty members, I can evaluate each faculty member individually for their respective courses.
 
-individually for their respective courses.
+• The user interface is designed to be intuitive, making it easy for me to locate the evaluation forms and complete them for the faculty 
 
-• The user interface is designed to be intuitive, making it easy for me to locate the evaluation forms
-
-and complete them for the faculty members I want to evaluate.
+members I want to evaluate.
 
 • The website may include a reminder or notification system to encourage students to provide
 
@@ -62,7 +60,6 @@ or misuse of the information.
 ### User Story: Get a degree in that, I can see my complete courses and the guideline.
 
 As a student, I want to access a full overview of the courses I have completed and the degree requirements through the university’s website, 
-
 allowing me to track my progress towards my degree and ensure that I meet all the necessary guidelines.
 
 ### Confirmation:
