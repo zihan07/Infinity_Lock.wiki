@@ -1260,5 +1260,7 @@ I want to access a full overview of the courses I have completed and the degree 
 * **Storage mechanism:** Use caching for frequently accessed content to reduce server load and improve response times.  
 
 
-PDF File:
+
+# PDF File:
+
 [CSE327_SRS_Group 1.pdf](https://github.com/zihan07/Infinity_Lock/files/12709581/CSE327_SRS_Group.1.pdf)
