@@ -14,3 +14,6 @@ Md. Yeasin
 ![Screenshot 2023-10-08 232016](https://github.com/zihan07/Infinity_Lock/assets/68527903/ded40997-0023-4058-ab65-ef8724969d00)
 ![Screenshot 2023-10-08 232031](https://github.com/zihan07/Infinity_Lock/assets/68527903/d10cd439-706e-4f7d-8472-f3b77bb71143)
 ![Screenshot 2023-10-08 232041](https://github.com/zihan07/Infinity_Lock/assets/68527903/27779b4a-085a-4113-9340-78fa4e6bc3e0)
+<img width="1440" alt="Screenshot 2023-10-08 at 11 25 08 PM" src="https://github.com/zihan07/Infinity_Lock/assets/142614394/e8884300-5c93-4d38-bab2-456fee1db60d">
+<img width="1440" alt="Screenshot 2023-10-08 at 11 25 14 PM" src="https://github.com/zihan07/Infinity_Lock/assets/142614394/8594de38-16aa-4a1a-a77a-47ac5bb7e53e">
+
