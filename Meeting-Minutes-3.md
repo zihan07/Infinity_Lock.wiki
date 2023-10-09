@@ -6,7 +6,7 @@
 
 ### [Decisions]
 
-Unit testing tool “PythonUnitTest” is selected for the project.
+Unit testing tool “HTML and CSS UnitTest” is selected for the project.
 
 ### [Actions]
 
