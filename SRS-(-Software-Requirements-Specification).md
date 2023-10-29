@@ -2,7 +2,7 @@
 
                                                         for
 
-                                            Lotus International University 
+                                                      "EDU365"
 
 Prepared by
 
