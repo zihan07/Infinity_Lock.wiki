@@ -1,9 +1,9 @@
 Welcome to the Infinity_Lock wiki!
 
-Our Project is Lotus International University.
+Our Project is EDU365.
 
 
-# Designing the website for Lotus International University involves creating a platform that serves the needs of students, parents, teachers, and administrators. Here are some essential features to consider when developing the University's website:
+# Designing the website for EDU365 involves creating a platform that serves the needs of students, parents, teachers, and administrators. Here are some essential features to consider when developing the University's website:
 
 ## Homepage with University Logo: 
 Start with an attractive homepage displaying the school's logo and name.
