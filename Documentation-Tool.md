@@ -18,3 +18,15 @@ Html Documentation:
 ![image](https://github.com/zihan07/Infinity_Lock/assets/85093810/e3031564-961c-45ff-ac2b-987915869286)
 ![image](https://github.com/zihan07/Infinity_Lock/assets/85093810/b3575bd8-e096-4d65-805a-da788dd817f5)
 
+
+# Documentation Tool : JsDoc
+## Installation Process:
+Follow the steps showed in the YouTube Video below (Link Given):
+Link: [Installation](https://www.youtube.com/watch?v=Nqv6UkTROak&pp=ygUVaG93IHRvIGluc3RhbGwganNkb2Mg)
+
+Using JsDoc :
+Link: [Using JsDoc Link](https://www.youtube.com/watch?v=lTCadytiCNs&pp=ygUsaG93IHRvIHVzZSBkb2N1bWVudGF0aW9uIHRvb2wgZm9yIGphdmFzY3JpcHQ%3D)
+
+JavaScript Documentation:
+![44784076-ad88e080-ab8c-11e8-9f07-bec2f183ce24](https://github.com/zihan07/Infinity_Lock/assets/85093810/86b50143-860d-4e9d-87f1-4d4ccb87e9b3)
+![zod-jsdoc-2](https://github.com/zihan07/Infinity_Lock/assets/85093810/c05e2af4-750d-438a-8828-b4a1a109ffbe)
